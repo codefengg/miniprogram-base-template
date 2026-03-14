@@ -1,0 +1,25 @@
+# dependencies
+node_modules/
+miniprogram/node_modules/
+miniprogram/miniprogram_npm/
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# build/cache
+dist/
+.cache/
+
+# IDE
+.idea/
+.vscode/*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# WeChat DevTools local config
+project.private.config.json
